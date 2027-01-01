@@ -5,7 +5,7 @@
 
 ### `AI/ML Developer` · `Software Developer` · `Open Source Learner`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+with+Python+%26+C%2B%2B;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Growing+through+Open+Source" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Exploring Technology+Creating Projects+Growing Through Open Source+%26+C%2B%2B;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Growing+through+Open+Source" />
 
 </div>
 
@@ -44,17 +44,6 @@ AI-powered disaster response and management platform.
 **Stack:** Python · FastAPI · PostgreSQL · PostGIS · React
 
 [Explore Project ↗](https://github.com/chetna-29/hackathon)
-
-</td>
-<td width="50%">
-
-### 🧊 Smart Fridge AI
-
-AI-powered food inventory and management application.
-
-**Stack:** MERN · Gemini API · MongoDB · Capacitor
-
-*Project showcase coming soon.*
 
 </td>
 </tr>
