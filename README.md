@@ -1,38 +1,85 @@
 
 <div align="center">
 
-# Hey, I'm Chetna Purohit 👋
+# Chetna Purohit
 
-### AI/ML Developer | CSE Student | Open Source Enthusiast
+### `AI/ML Developer` · `Software Developer` · `Open Source Learner`
 
-Building, learning and exploring technology.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+with+Python+%26+C%2B%2B;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Growing+through+Open+Source" />
 
 </div>
 
 ---
 
-## 🌱 About Me
+## ✦ About Me
 
-- 🎓 Computer Science Engineering (AI & ML)
-- 💻 Interested in Python, C++ and Software Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🌍 Starting my Open Source journey
-- 🎯 Preparing for GSoC 2027
+Hey! I'm Chetna, a Computer Science student specializing in AI & Machine Learning.
 
-## 🛠️ Tech Stack
+- 🎓 B.Tech CSE (AI/ML)
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Interested in building real-world software.
+- 🌱 Learning and contributing to Open Source.
+- 🎯 Working towards GSoC 2027.
 
-Python · C++ · JavaScript · SQL · React · Node.js · MongoDB
+---
 
-## 🎯 Currently Exploring
+## ✦ Tech Stack
 
-- Machine Learning
-- Open Source Development
-- Backend Development
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,express,mongodb,postgres,git,github,vscode&theme=dark" />
+</p>
+
+---
+
+## ✦ Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔥 FIRE-EYE
+
+AI-powered disaster response and management platform.
+
+**Stack:** Python · FastAPI · PostgreSQL · PostGIS · React
+
+[Explore Project ↗](https://github.com/chetna-29/hackathon)
+
+</td>
+<td width="50%">
+
+### 🧊 Smart Fridge AI
+
+AI-powered food inventory and management application.
+
+**Stack:** MERN · Gemini API · MongoDB · Capacitor
+
+*Project showcase coming soon.*
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ GitHub Analytics
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=chetna-29&theme=tokyo-night&hide_border=true" />
+
+</div>
 
 ---
 
 <div align="center">
 
-*Learn • Build • Contribute* 🚀
+### ✦ Learn. Build. Contribute.
+
+*Creating, experimenting and getting better every day.*
 
 </div>
