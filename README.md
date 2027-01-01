@@ -1,7 +1,7 @@
 
 <div align="center">
 
-#Hey, I'm Chetna Purohit
+# Hey, I'm Chetna Purohit
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Exploring+Technology;Creating+Projects;Growing+Through+Open+Source;Exploring+Artificial+Intelligence;Learning+Machine+Learning" />
 
