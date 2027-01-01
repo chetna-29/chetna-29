@@ -29,15 +29,13 @@ Hey! I'm Chetna, a Computer Science student specializing in AI & Machine Learnin
 
 ---
 
+
 ## ✦ GitHub Analytics
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
 ---
 
@@ -59,13 +57,3 @@ Hey! I'm Chetna, a Computer Science student specializing in AI & Machine Learnin
 
 </div>
 
-
----
-
-<div align="center">
-
-### ✦ Learn. Build. Contribute.
-
-*Creating, experimenting and getting better every day.*
-
-</div>
