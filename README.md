@@ -1,9 +1,11 @@
 
 <div align="center">
 
-# Hey, I'm Chetna Purohit
+# Hey, I'm Chetna Purohit 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Exploring+Technology;Creating+Projects;Growing+Through+Open+Source;Exploring+Artificial+Intelligence;Learning+Machine+Learning" />
+### AI/ML Developer · Software Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Exploring+Technology;Building+Creative+Solutions;Learning+and+Growing;Turning+Ideas+into+Reality" />
 
 </div>
 
@@ -11,49 +13,38 @@
 
 ## ✦ About Me
 
-Hey! I'm Chetna, a Computer Science student specializing in AI & Machine Learning.
+I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning, interested in software development, intelligent systems, and open-source technologies.
 
-- 🎓 B.Tech CSE (AI/ML)
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Interested in building real-world software.
-- 🌱 Learning and contributing to Open Source.
-- 🎯 Working towards GSoC 2027.
+I enjoy exploring new technologies, solving problems, and building things that make a difference.
 
 ---
 
 ## ✦ Tech Stack
 
-<p align="center">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,express,mongodb,postgres,git,github,vscode&theme=dark" />
-</p>
+
+</div>
 
 ---
-
 
 ## ✦ GitHub Analytics
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
 
-## ✦ Current Focus
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 
-- Strengthening Machine Learning fundamentals.
-- Exploring real-world open-source repositories.
-- Improving problem-solving skills.
-- Building impactful software projects.
-- Preparing for Google Summer of Code 2027.
+</div>
 
 ---
 
 <div align="center">
 
-### ✦ Learn. Build. Contribute.
+### ✦ Building ideas into reality.
 
-*Creating, experimenting and getting better every day.*
+*Learn. Create. Evolve.*
 
 </div>
-
