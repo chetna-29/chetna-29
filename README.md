@@ -29,15 +29,13 @@ I enjoy exploring new technologies, solving problems, and building things that m
 
 ---
 
+
 ## ✦ GitHub Analytics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=chetna-29&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=chetna-29&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
 ---
 
